@@ -1,0 +1,23 @@
+{
+  "language": "ja",
+  "categories": {
+    "delete": true,
+    "network": true,
+    "downloadExec": true,
+    "install": true,
+    "git": true,
+    "permissions": true,
+    "cloud": true,
+    "system": true,
+    "opaque": true
+  },
+  "gitPush": {
+    "allowBranches": ["feature/*", "fix/*"]
+  },
+  "log": {
+    "enabled": false,
+    "path": "~/.claude/permission-guard.log.jsonl",
+    "maxBytes": 1048576,
+    "maxFiles": 3
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "claude-code-permission-guard",
+  "version": "0.1.0",
+  "description": "A Claude Code PreToolUse hook that sends risky Bash commands to the permission prompt with a plain-language explanation.",
+  "private": true,
+  "license": "MIT",
+  "author": "Atsushi Hane",
+  "main": "permission-guard.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "pretooluse",
+    "permissions",
+    "bash"
+  ]
+}
